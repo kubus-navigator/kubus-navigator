@@ -4,7 +4,7 @@
 
 Versteckte Kuben in Aion 2 Global verraten sich durch ihren Klang. Der Kubus Navigator hört beim Spielen mit und zeigt dir mit einem Pfeil, wo sie liegen. Er ist kostenlos und läuft unter Windows 10 und 11, auf Deutsch und Englisch.
 
-- **[Website mit Download und Anleitung](https://kubus-navigator.github.io/)**
+- **[Website mit Download und Anleitung](https://kubusnavigator.com/)**
 - **[Discord beitreten](https://discord.gg/KsEvPvEbQG)**: Neuigkeiten, Hilfe und andere Kubusjäger
 
 Hier liegen nur die Downloads. Den Quelltext findest du hier nicht. Die Dateien „Source code“, die GitHub bei jeder Version anzeigt, enthalten das Programm nicht. Lade immer `Kubus-Navigator.zip`.
@@ -21,7 +21,7 @@ Inoffizielles Fanprojekt, keine Verbindung zu NCSOFT. Aion 2 und NCSOFT sind Mar
 
 Hidden cubes in Aion 2 Global give themselves away by their sound. Kubus Navigator listens while you play and shows you with an arrow where they are. It is free and runs on Windows 10 and 11, in German and English.
 
-- **[Website with download and setup guide](https://kubus-navigator.github.io/en/)**
+- **[Website with download and setup guide](https://kubusnavigator.com/en/)**
 - **[Join our Discord](https://discord.gg/KsEvPvEbQG)**: news, help and other cube hunters
 
 This repository only holds the downloads. It does not contain the source code. The “Source code” files GitHub shows for every version do not contain the program. Always download `Kubus-Navigator.zip`.
