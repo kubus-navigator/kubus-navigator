@@ -1,0 +1,60 @@
+name: Bug melden / Report a bug
+description: Etwas klappt nicht. / Something does not work.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Am schnellsten geht es im Navigator über „Bug melden“ unten links.** Dort kommen die technischen Angaben von allein mit. Dieses Formular ist für den Fall, dass er nicht startet.
+        Alles hier ist öffentlich. Schreib bitte keine Passwörter, Mailadressen oder Charakternamen hinein.
+
+        **The fastest way is “Report a bug” at the bottom left of the navigator.** It adds the technical details for you. Use this form if the program does not start.
+        Everything here is public. Please do not include passwords, email addresses or character names.
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: Steht im Navigator unten links. Startet er nicht, schreib „weiß ich nicht“. / Shown at the bottom left of the navigator. If it does not start, write “I don't know”.
+      placeholder: 1.2.0
+    validations:
+      required: true
+  - type: dropdown
+    id: bereich
+    attributes:
+      label: Worum geht es? / What is it about?
+      options:
+        - Startet nicht / Does not start
+        - Standort oder Minimap / Position or minimap
+        - Kubus nicht gehört / Cube not heard
+        - Falscher Alarm / False alarm
+        - Falsche Richtung / Wrong direction
+        - Zählung oder Statistik / Counting or statistics
+        - Einblendungen im Spiel / In-game overlay
+        - Update oder Anmeldung / Update or sign-in
+        - Etwas anderes / Something else
+    validations:
+      required: true
+  - type: textarea
+    id: ablauf
+    attributes:
+      label: Was ist passiert? / What happened?
+      description: Was hast du gemacht, was hast du erwartet, was kam stattdessen? / What did you do, what did you expect, what happened instead?
+    validations:
+      required: true
+  - type: input
+    id: bild
+    attributes:
+      label: Auflösung und Windows-Skalierung / Resolution and Windows scaling
+      placeholder: 2560x1440, 125 %
+  - type: dropdown
+    id: sprache
+    attributes:
+      label: Sprache im Spiel / Game language
+      options: [Deutsch, English, Français, Andere / Other]
+  - type: checkboxes
+    id: quelle
+    attributes:
+      label: Bitte bestätigen / Please confirm
+      options:
+        - label: Ich habe den Navigator über eure eigene Website oder GitHub geladen. / I downloaded the navigator from your own website or GitHub.
+          required: true

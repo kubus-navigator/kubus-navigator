@@ -1,0 +1,33 @@
+name: Idee vorschlagen / Suggest an idea
+description: Was würde dir beim Jagen helfen? / What would help you while hunting?
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Im Navigator unter „Updates“ stehen schon Vorschläge, über die du abstimmen kannst.
+        Der Navigator wertet nur Bild und Ton aus. Ideen, für die er Speicher oder Datenverkehr des Spiels lesen oder das Spiel bedienen müsste, setzen wir nicht um.
+
+        The navigator already lists suggestions under “Updates”, and you can vote on them there.
+        The navigator only analyses picture and sound. We do not build ideas that would need it to read game memory or network traffic or to control the game.
+  - type: textarea
+    id: lage
+    attributes:
+      label: Was stört dich gerade? / What bothers you right now?
+      description: Beschreib die Lage im Spiel, nicht gleich die Lösung. / Describe the situation in the game rather than the solution.
+    validations:
+      required: true
+  - type: textarea
+    id: idee
+    attributes:
+      label: Deine Idee / Your idea
+    validations:
+      required: true
+  - type: dropdown
+    id: wie-oft
+    attributes:
+      label: Wie oft bräuchtest du das? / How often would you need it?
+      options:
+        - Bei jeder Jagd / On every hunt
+        - Ab und zu / Now and then
+        - Selten / Rarely
