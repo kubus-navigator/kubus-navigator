@@ -6,6 +6,8 @@ Hidden Cubes in AION 2 Global give themselves away by their sound. Kubus Navigat
 
 Versteckte Kuben in Aion 2 Global verraten sich durch ihren Klang. Der Kubus Navigator hört beim Spielen mit und zeigt dir mit einem Pfeil, wo sie liegen. Er ist kostenlos und läuft unter Windows 10 und 11, auf Deutsch und Englisch.
 
+**Auf Wunsch: Mitlesen.** Schaltest du es beim ersten Start ein, liest der Kubus Navigator zusätzlich mit, was der Spielserver an deinen PC schickt, und meldet damit Kuben. Mitgelesen wird dabei alles, was der Server schickt, auch Daten anderer Spieler. Diese speichert und verschickt das Programm nicht. Du brauchst dafür Npcap, einen kostenlosen Treiber von einem anderen Hersteller. Er ist nicht dabei. Ohne dein Ja bleibt es bei Bild und Ton.
+
 - **[Website mit Download und Anleitung](https://kubusnavigator.com/)**
 - **[Discord beitreten](https://discord.gg/KsEvPvEbQG)**: Neuigkeiten, Hilfe und andere Kubusjäger
 
